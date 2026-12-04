@@ -1,4 +1,4 @@
-function prueba0206
+function control_esp32_distancia_y_velocidad
     % Parámetros
     btName = 'ESP32 BT Car'; % Nombre Bluetooth ESP32
     btChannel = 1; % Canal Bluetooth, ajusta si es necesario
