@@ -1,0 +1,14 @@
+dimension1 = randi([1,10]);
+dimension2 = randi([1,10]);
+matriz_aleatoria1 = randi([10 50],m,n);
+matriz_aleatoria2 = randi([10 50],m,n);
+q = 0;
+t = 0;
+matriz_sumas = zeros;
+for i = (0:dimension1)
+    q = q+1;
+    for j = (0:dimension2)
+        t = t+1;
+        matriz_sumas(i,j) = matriz_aleatoria1(i,j)+matriz_aleatoria2(i,j);
+    end
+end
