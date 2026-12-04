@@ -1,4 +1,4 @@
-function wasd_control
+function control_esp32_con_teclas_wasd
     % Inicializar velocidad por defecto
     velocidad = 128;
 
