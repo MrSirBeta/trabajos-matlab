@@ -1,4 +1,4 @@
-function GUI_Robot_MPU6050
+function control_robot_esp32_mpu6050_bluetooth_v2
 % GUI_Robot_MPU6050
 % Interfaz gráfica para:
 % - Conectarse automáticamente al ESP32 por Bluetooth ("RobotMPU6050", canal 1).
