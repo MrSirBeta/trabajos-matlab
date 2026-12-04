@@ -1,4 +1,4 @@
-function controlRobotMATLAB()
+function control_robot_esp32_odometria_serial()
     % ---------------- Parámetros ----------------
     Diametro_Rueda = 22; % cm
     PulsosPorRevolucion = 20;
