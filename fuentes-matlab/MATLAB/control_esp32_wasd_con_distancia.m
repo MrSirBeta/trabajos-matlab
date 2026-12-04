@@ -1,4 +1,4 @@
-function wasd_control_con_distancia
+function control_esp32_wasd_con_distancia
     velocidad = 128;
     try
         btSerial = bluetooth("ESP32 BT Car", 1);
