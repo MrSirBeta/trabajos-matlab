@@ -1,4 +1,4 @@
-function GUI_Robot_MMA845x
+function control_robot_esp32_mma845x_serial
 % GUI para controlar robot ESP32 + MMA845x
 % - Lee ax, ay, az desde ESP32 (3 valores CSV)
 % - Controla motores vía comandos "VEL,vIzq,vDer"
