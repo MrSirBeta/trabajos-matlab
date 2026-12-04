@@ -1,6 +1,6 @@
 
 
-function pruebamf()
+function control_esp32_velocidad_distancia_bluetooth()
     velocidad = 150;  % Valor inicial
 
     % Conexión Bluetooth
