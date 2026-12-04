@@ -1,4 +1,4 @@
-function GUI_Robot_MPU6050
+function control_robot_esp32_mpu6050_serial
 % GUI_Robot_MPU6050
 % por qué: agrupar en una sola función toda la interfaz gráfica para controlar el robot.
 % para qué: permitir ejecutar la GUI simplemente llamando GUI_Robot_MPU6050 desde MATLAB.
